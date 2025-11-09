@@ -1,0 +1,97 @@
+                                                                 PAGE NO.    1
+
+
+
+             ****************************************************        
+             *                                                  *        
+             *           STAAD.Pro 2024/Academic                *        
+             *           Version  24.00.00.577                  *        
+             *           Proprietary Program of                 *        
+             *           Bentley Systems, Inc.                  *        
+             *           Date=    OCT  5, 2024                  *        
+             *           Time=    16:31: 9                      *        
+             *                                                  *        
+             *  Licensed to:                                    *        
+             ****************************************************        
+
+
+
+     1. STAAD SPACE
+INPUT FILE: C:\Users\HP\Desktop\Mini Project\2.STD
+     2. START JOB INFORMATION
+     3. ENGINEER DATE 28-SEP-24
+     4. END JOB INFORMATION
+     5. INPUT WIDTH 79
+     6. UNIT METER KN
+     7. JOINT COORDINATES
+     8. 1 0 0 20; 2 20 0 20; 3 20 0 0; 4 0 0 0; 5 0 5.00001 20; 6 20 5.00001 20
+     9. 7 20 5.00001 0; 8 0 5.00001 0; 9 10 10 20; 10 10 10 0
+    10. MEMBER INCIDENCES
+    11. 1 1 5; 2 5 6; 3 6 2; 4 7 6; 5 7 3; 6 8 7; 7 8 4; 8 8 5
+    12. ELEMENT INCIDENCES SHELL
+    13. 13 8 10 9 5; 14 10 7 6 9; 15 8 10 9 5; 16 10 7 6 9
+    14. DEFINE MATERIAL START
+    15. ISOTROPIC CONCRETE
+    16. E 2.17184E+07
+    17. POISSON 0.17
+    18. DENSITY 23.5615
+    19. ALPHA 5.5E-06
+    20. DAMP 0.05
+    21. G 9.28137E+06
+    22. TYPE CONCRETE
+    23. STRENGTH FCU 27578.9
+    24. ISOTROPIC STEEL
+    25. E 1.99947E+08
+    26. POISSON 0.3
+    27. DENSITY 76.8191
+    28. ALPHA 6.5E-06
+    29. DAMP 0.03
+    30. G 7.7221E+07
+    31. TYPE STEEL
+    32. STRENGTH RY 1.5 RT 1.2
+    33. END DEFINE MATERIAL
+    34. MEMBER PROPERTY
+    35. 1 3 5 7 PRIS YD 0.3 ZD 0.3
+    36. MEMBER PROPERTY 'INDIA (IS 2023).DB3'
+    37. 2 4 6 8 TABLE 'WPB' ST 'WPB300X300X100.84'
+    38. CONSTANTS
+     STAAD SPACE                                              -- PAGE NO.    2
+        
+    39. MATERIAL CONCRETE MEMB 1 3 5 7 13 TO 16
+    40. MATERIAL STEEL MEMB 2 4 6 8
+    41. SUPPORTS
+    42. 1 TO 4 FIXED
+    43. LOAD 1 LOADTYPE DEAD  TITLE DL
+   **WARNING- ELEMENTS      13 &      15 ARE BETWEEN THE SAME JOINTS.
+   **WARNING- ELEMENTS      14 &      16 ARE BETWEEN THE SAME JOINTS.
+    44. SELFWEIGHT Y -1 LIST ALL
+    45. PERFORM ANALYSIS PRINT ALL
+
+   ***ERROR*** THICKNESS NOT PROVIDED FOR ELEMENT     13
+
+   ***ERROR*** THICKNESS NOT PROVIDED FOR ELEMENT     14
+
+   ***ERROR*** THICKNESS NOT PROVIDED FOR ELEMENT     15
+
+   ***ERROR*** THICKNESS NOT PROVIDED FOR ELEMENT     16
+   ANALYSIS WILL NOT BE PERFORMED. DATA-CHECK MODE ENTERED.
+
+
+
+
+             *********** END OF THE STAAD.Pro RUN ***********         
+
+               **** DATE= OCT  5,2024   TIME= 16:31:10 ****
+
+         ************************************************************
+         *   For technical assistance on STAAD.Pro, please visit    *
+         *   http://www.bentley.com/en/support/                     *
+         *                                                          *
+         *   Details about additional assistance from               *
+         *   Bentley and Partners can be found at program menu      *
+         *   Help->Technical Support                                *
+         *                                                          *
+         *           Copyright (c) Bentley Systems, Inc.            *
+         *                http://www.bentley.com                    *
+         ************************************************************
+                                                                     

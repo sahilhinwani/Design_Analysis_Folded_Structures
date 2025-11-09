@@ -1,0 +1,204 @@
+                                                                 PAGE NO.    1
+
+
+
+             ****************************************************        
+             *                                                  *        
+             *           STAAD.Pro 2024/Academic                *        
+             *           Version  24.00.00.577                  *        
+             *           Proprietary Program of                 *        
+             *           Bentley Systems, Inc.                  *        
+             *           Date=    NOV 14, 2024                  *        
+             *           Time=     1:16:55                      *        
+             *                                                  *        
+             *  Licensed to:                                    *        
+             ****************************************************        
+
+
+
+     1. STAAD SPACE
+INPUT FILE: C:\Users\HP\Desktop\Mini Project\Structure3[1].STD
+     2. START JOB INFORMATION
+     3. ENGINEER DATE 01-OCT-24
+     4. END JOB INFORMATION
+     5. INPUT WIDTH 79
+     6. UNIT METER KN
+     7. JOINT COORDINATES
+     8. 1 0 12 0; 2 6.00001 17 0; 3 13 17 0; 4 20 11 0; 5 0 12 20; 6 6.00001 17 20
+     9. 7 13 17 20; 8 20 11 20; 9 0 2 0; 12 20 1 0; 13 0 2 20; 14 20 1 20
+    10. MEMBER INCIDENCES
+    11. 1 1 2; 2 2 3; 3 3 4; 4 3 7; 5 6 2; 6 5 1; 7 5 6; 8 7 6; 9 4 8; 10 8 7; 11 9 1
+    12. 12 13 5; 15 12 4; 16 14 8
+    13. ELEMENT INCIDENCES SHELL
+    14. 17 1 2 6 5; 18 2 3 7 6; 19 3 4 8 7
+    15. ELEMENT PROPERTY
+    16. 17 TO 19 THICKNESS 0.2
+    17. DEFINE MATERIAL START
+    18. ISOTROPIC CONCRETE
+    19. E 2.17184E+07
+    20. POISSON 0.17
+    21. DENSITY 23.6158
+    22. ALPHA 5E-06
+    23. DAMP 0.05
+    24. TYPE CONCRETE
+    25. STRENGTH FCU 27578.9
+    26. ISOTROPIC STEEL
+    27. E 1.99947E+08
+    28. POISSON 0.3
+    29. DENSITY 76.8191
+    30. ALPHA 6E-06
+    31. DAMP 0.03
+    32. TYPE STEEL
+    33. STRENGTH FY 248210 FU 399894 RY 1.5 RT 1.2
+    34. END DEFINE MATERIAL
+    35. MEMBER PROPERTY
+    36. 1 TO 12 15 16 TAPERED 0.2 0.06 0.2 0.2 0.03 0.2 0.03
+    37. CONSTANTS
+    38. MATERIAL STEEL ALL
+     STAAD SPACE                                              -- PAGE NO.    2
+        
+    39. SUPPORTS
+    40. 9 12 TO 14 FIXED
+    41. LOAD 1 LOADTYPE DEAD  TITLE LOAD CASE 1
+    42. SELFWEIGHT Y -1 LIST ALL
+    43. PERFORM ANALYSIS PRINT ALL
+
+
+
+            P R O B L E M   S T A T I S T I C S
+            -----------------------------------
+
+     NUMBER OF JOINTS         12  NUMBER OF MEMBERS      14
+     NUMBER OF PLATES          3  NUMBER OF SOLIDS        0
+     NUMBER OF SURFACES        0  NUMBER OF SUPPORTS      4
+
+           Using 64-bit analysis engine.
+ 
+           SOLVER USED IS THE IN-CORE ADVANCED MATH SOLVER
+ 
+   TOTAL      PRIMARY LOAD CASES =     1, TOTAL DEGREES OF FREEDOM =      48
+   TOTAL LOAD COMBINATION  CASES =     0  SO FAR.
+
+     STAAD SPACE                                              -- PAGE NO.    3
+        
+
+
+   LOADING     1  LOADTYPE DEAD  TITLE LOAD CASE 1                            
+   -----------
+
+       SELFWEIGHT  Y   -1.000
+
+      ACTUAL WEIGHT OF THE STRUCTURE =    7647.156 KN  
+
+
+FOR LOADING -     1
+APPLIED JOINT EQUIVALENT LOADS
+ JOINT   FORCE-X     FORCE-Y     FORCE-Z      MOM-X       MOM-Y       MOM-Z
+     1-4.10895E-08-6.29603E+02 0.00000E+00 5.22370E+01 0.00000E+00-6.11977E+00
+     2-4.10895E-08-1.16499E+03 0.00000E+00 5.22370E+01 0.00000E+00-2.79237E-01
+     3-4.81298E-08-1.27435E+03 0.00000E+00 5.22370E+01 0.00000E+00-2.02901E+00
+     4-4.81298E-08-7.38968E+02 0.00000E+00 5.22370E+01 0.00000E+00 8.42802E+00
+     5-4.10895E-08-6.29603E+02 0.00000E+00-5.22370E+01 0.00000E+00-6.11977E+00
+     6-4.10895E-08-1.16499E+03 0.00000E+00-5.22370E+01 0.00000E+00-2.79237E-01
+     7-4.81298E-08-1.27435E+03 0.00000E+00-5.22370E+01 0.00000E+00-2.02901E+00
+     8-4.81298E-08-7.38968E+02 0.00000E+00-5.22370E+01 0.00000E+00 8.42802E+00
+     9 0.00000E+00-7.83555E+00 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+    12 0.00000E+00-7.83555E+00 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+    13 0.00000E+00-7.83555E+00 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+    14 0.00000E+00-7.83555E+00 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+
+          STATIC LOAD/REACTION/EQUILIBRIUM SUMMARY FOR CASE NO.     1
+          LOADTYPE DEAD  TITLE LOAD CASE 1                            
+
+
+           CENTER OF FORCE BASED ON X FORCES ONLY (METE).
+         (FORCES IN NON-GLOBAL DIRECTIONS WILL INVALIDATE RESULTS)
+
+                        X =  0.190611723E+02
+                        Y =  0.263789760E+02
+                        Z =  0.185372260E+02
+
+           CENTER OF FORCE BASED ON Y FORCES ONLY (METE).
+         (FORCES IN NON-GLOBAL DIRECTIONS WILL INVALIDATE RESULTS)
+
+                        X =  0.100671531E+02
+                        Y =  0.149535588E+02
+                        Z =  0.100000002E+02
+TOTAL APPLIED LOAD     1
+
+   ***TOTAL APPLIED LOAD ( KN   METE ) SUMMARY (LOADING     1 )
+       SUMMATION FORCE-X =          -0.00
+       SUMMATION FORCE-Y =       -7647.16
+       SUMMATION FORCE-Z =           0.00
+
+      SUMMATION OF MOMENTS AROUND THE ORIGIN-
+      MX=       76471.56  MY=          -0.00  MZ=      -76985.09
+
+     STAAD SPACE                                              -- PAGE NO.    4
+        
+TOTAL REACTION LOAD    1
+
+   ***TOTAL REACTION LOAD( KN   METE ) SUMMARY (LOADING     1 )
+       SUMMATION FORCE-X =           0.00
+       SUMMATION FORCE-Y =        7647.16
+       SUMMATION FORCE-Z =          -0.00
+
+      SUMMATION OF MOMENTS AROUND THE ORIGIN-
+      MX=      -76471.56  MY=           0.00  MZ=       76985.08
+
+
+   MAXIMUM DISPLACEMENTS (  CM  /RADIANS) (LOADING      1)
+             MAXIMUMS    AT NODE
+      X = -2.48352E+01       5
+      Y = -3.09619E+01       3
+      Z = -7.12646E-02       3
+      RX=  3.54655E-02       1
+      RY= -2.90799E-02       5
+      RZ=  2.96267E-02       4
+
+
+
+   EXTERNAL AND INTERNAL JOINT LOAD SUMMARY ( KN   METE )-
+
+   JT     EXT FX/   EXT FY/   EXT FZ/    EXT MX/    EXT MY/    EXT MZ/
+          INT FX    INT FY    INT FZ     INT MX     INT MY     INT MZ
+
+                                                                      SUPPORT=1
+     9      0.00     -7.84      0.00       0.00       0.00       0.00
+          -95.07  -1886.27    -18.10     -60.37       3.06     417.10  111111
+
+    12      0.00     -7.84      0.00       0.00       0.00       0.00
+           95.07  -1921.63    -16.45     -54.89      -2.84    -415.32  111111
+
+    13      0.00     -7.84      0.00       0.00       0.00       0.00
+          -95.07  -1886.27     18.10      60.37      -3.06     417.10  111111
+
+    14      0.00     -7.84      0.00       0.00       0.00       0.00
+           95.07  -1921.63     16.45      54.89       2.84    -415.32  111111
+
+
+
+   ************ END OF DATA FROM INTERNAL STORAGE ************
+
+
+    44. FINISH
+
+
+             *********** END OF THE STAAD.Pro RUN ***********         
+
+               **** DATE= NOV 14,2024   TIME=  1:16:56 ****
+
+     STAAD SPACE                                              -- PAGE NO.    5
+        
+         ************************************************************
+         *   For technical assistance on STAAD.Pro, please visit    *
+         *   http://www.bentley.com/en/support/                     *
+         *                                                          *
+         *   Details about additional assistance from               *
+         *   Bentley and Partners can be found at program menu      *
+         *   Help->Technical Support                                *
+         *                                                          *
+         *           Copyright (c) Bentley Systems, Inc.            *
+         *                http://www.bentley.com                    *
+         ************************************************************
+                                                                     

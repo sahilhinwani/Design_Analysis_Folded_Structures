@@ -1,0 +1,208 @@
+                                                                 PAGE NO.    1
+
+
+
+             ****************************************************        
+             *                                                  *        
+             *           STAAD.Pro 2024/Academic                *        
+             *           Version  24.00.00.577                  *        
+             *           Proprietary Program of                 *        
+             *           Bentley Systems, Inc.                  *        
+             *           Date=    NOV 14, 2024                  *        
+             *           Time=     1:42:39                      *        
+             *                                                  *        
+             *  Licensed to:                                    *        
+             ****************************************************        
+
+
+
+     1. STAAD SPACE
+INPUT FILE: C:\Users\HP\Desktop\Mini Project\Structure4[1].STD
+     2. START JOB INFORMATION
+     3. ENGINEER DATE 01-OCT-24
+     4. END JOB INFORMATION
+     5. INPUT WIDTH 79
+     6. UNIT METER KN
+     7. JOINT COORDINATES
+     8. 1 0 12 0; 2 6.50001 12 0; 3 13 12 0; 4 20 12 0; 5 3.25001 15 0; 6 9.75002 15 0
+     9. 7 16.5 15 0; 8 0 2 0; 11 20 2 0; 12 0 12 -20; 13 6.50001 12 -20; 14 13 12 -20
+    10. 15 20 12 -20; 16 3.25001 15 -20; 17 9.75002 15 -20; 18 16.5 15 -20; 19 0 2 -20
+    11. 20 20 2 -20
+    12. MEMBER INCIDENCES
+    13. 1 1 5; 2 2 5; 3 2 6; 4 6 3; 5 3 7; 6 7 4; 7 12 1; 8 16 5; 9 13 2; 10 17 6
+    14. 11 14 3; 12 18 7; 13 15 4; 14 15 18; 15 18 14; 16 17 14; 17 17 13; 18 13 16
+    15. 19 16 12; 20 19 12; 21 8 1; 22 11 4; 23 15 20
+    16. ELEMENT INCIDENCES SHELL
+    17. 24 4 7 18 15; 25 18 7 3 14; 26 14 17 6 3; 27 17 6 2 13; 28 13 16 5 2
+    18. 29 5 1 12 16
+    19. ELEMENT PROPERTY
+    20. 24 TO 29 THICKNESS 0.2
+    21. DEFINE MATERIAL START
+    22. ISOTROPIC CONCRETE
+    23. E 2.17184E+07
+    24. POISSON 0.17
+    25. DENSITY 23.6158
+    26. ALPHA 5E-06
+    27. DAMP 0.05
+    28. TYPE CONCRETE
+    29. STRENGTH FCU 27578.9
+    30. ISOTROPIC STEEL
+    31. E 1.99947E+08
+    32. POISSON 0.3
+    33. DENSITY 76.8191
+    34. ALPHA 6E-06
+    35. DAMP 0.03
+    36. TYPE STEEL
+    37. STRENGTH FY 248210 FU 399894 RY 1.5 RT 1.2
+    38. END DEFINE MATERIAL
+     STAAD SPACE                                              -- PAGE NO.    2
+        
+    39. MEMBER PROPERTY
+    40. 1 TO 23 TAPERED 0.2 0.06 0.2 0.2 0.03 0.2 0.03
+    41. CONSTANTS
+    42. MATERIAL CONCRETE MEMB 24 TO 29
+    43. MATERIAL STEEL MEMB 1 TO 23
+    44. SUPPORTS
+    45. 8 11 19 20 FIXED
+    46. LOAD 1 LOADTYPE DEAD  TITLE LOAD CASE 1
+    47. SELFWEIGHT Y -1 LIST ALL
+    48. PERFORM ANALYSIS PRINT ALL
+
+
+
+            P R O B L E M   S T A T I S T I C S
+            -----------------------------------
+
+     NUMBER OF JOINTS         18  NUMBER OF MEMBERS      23
+     NUMBER OF PLATES          6  NUMBER OF SOLIDS        0
+     NUMBER OF SURFACES        0  NUMBER OF SUPPORTS      4
+
+           Using 64-bit analysis engine.
+ 
+           SOLVER USED IS THE IN-CORE ADVANCED MATH SOLVER
+ 
+   TOTAL      PRIMARY LOAD CASES =     1, TOTAL DEGREES OF FREEDOM =      84
+   TOTAL LOAD COMBINATION  CASES =     0  SO FAR.
+
+     STAAD SPACE                                              -- PAGE NO.    3
+        
+
+
+   LOADING     1  LOADTYPE DEAD  TITLE LOAD CASE 1                            
+   -----------
+
+       SELFWEIGHT  Y   -1.000
+
+      ACTUAL WEIGHT OF THE STRUCTURE =    2908.558 KN  
+
+
+FOR LOADING -     1
+APPLIED JOINT EQUIVALENT LOADS
+ JOINT   FORCE-X     FORCE-Y     FORCE-Z      MOM-X       MOM-Y       MOM-Z
+     1 3.18489E-08-1.31424E+02 0.00000E+00-5.22370E+01 0.00000E+00-1.87722E+00
+     2-2.32167E-07-2.31506E+02 0.00000E+00-5.22370E+01 0.00000E+00-9.05106E-06
+     3 9.24066E-08-2.36063E+02 0.00000E+00-5.22370E+01 0.00000E+00-2.29810E-01
+     4-8.26039E-08-1.35982E+02 0.00000E+00-5.22370E+01 0.00000E+00 2.10701E+00
+     5 6.56463E-08-2.31506E+02 0.00000E+00-5.22370E+01 0.00000E+00 8.62006E-06
+     6-2.56162E-07-2.31505E+02 0.00000E+00-5.22370E+01 0.00000E+00 2.71532E-05
+     7 0.00000E+00-2.40622E+02 0.00000E+00-5.22370E+01 0.00000E+00 0.00000E+00
+     8 0.00000E+00-7.83555E+00 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+    11 0.00000E+00-7.83555E+00 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+    12 3.18489E-08-1.31424E+02 0.00000E+00 5.22370E+01 0.00000E+00-1.87722E+00
+    13-2.32167E-07-2.31506E+02 0.00000E+00 5.22370E+01 0.00000E+00-9.05106E-06
+    14 9.24066E-08-2.36063E+02 0.00000E+00 5.22370E+01 0.00000E+00-2.29810E-01
+    15-8.26039E-08-1.35982E+02 0.00000E+00 5.22370E+01 0.00000E+00 2.10701E+00
+    16 6.56463E-08-2.31506E+02 0.00000E+00 5.22370E+01 0.00000E+00 8.62006E-06
+    17-2.56162E-07-2.31505E+02 0.00000E+00 5.22370E+01 0.00000E+00 2.71532E-05
+    18 0.00000E+00-2.40622E+02 0.00000E+00 5.22370E+01 0.00000E+00 0.00000E+00
+    19 0.00000E+00-7.83555E+00 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+    20 0.00000E+00-7.83555E+00 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+
+          STATIC LOAD/REACTION/EQUILIBRIUM SUMMARY FOR CASE NO.     1
+          LOADTYPE DEAD  TITLE LOAD CASE 1                            
+
+
+           CENTER OF FORCE BASED ON Y FORCES ONLY (METE).
+         (FORCES IN NON-GLOBAL DIRECTIONS WILL INVALIDATE RESULTS)
+
+                        X =  0.992230894E+01
+                        Y =  0.133437503E+02
+                        Z = -0.100000003E+02
+TOTAL APPLIED LOAD     1
+
+   ***TOTAL APPLIED LOAD ( KN   METE ) SUMMARY (LOADING     1 )
+       SUMMATION FORCE-X =          -0.00
+       SUMMATION FORCE-Y =       -2908.56
+       SUMMATION FORCE-Z =           0.00
+
+      SUMMATION OF MOMENTS AROUND THE ORIGIN-
+      MX=      -29085.59  MY=           0.00  MZ=      -28859.62
+
+TOTAL REACTION LOAD    1
+
+   ***TOTAL REACTION LOAD( KN   METE ) SUMMARY (LOADING     1 )
+       SUMMATION FORCE-X =           0.00
+       SUMMATION FORCE-Y =        2908.56
+       SUMMATION FORCE-Z =          -0.00
+     STAAD SPACE                                              -- PAGE NO.    4
+        
+
+      SUMMATION OF MOMENTS AROUND THE ORIGIN-
+      MX=       29085.59  MY=          -0.00  MZ=       28859.62
+
+
+   MAXIMUM DISPLACEMENTS (  CM  /RADIANS) (LOADING      1)
+             MAXIMUMS    AT NODE
+      X =  1.93523E+01       4
+      Y = -7.44101E+01       6
+      Z =  3.84627E-02       6
+      RX=  2.28554E-02      15
+      RY=  1.93710E-02       4
+      RZ= -9.56434E-02       5
+
+
+
+   EXTERNAL AND INTERNAL JOINT LOAD SUMMARY ( KN   METE )-
+
+   JT     EXT FX/   EXT FY/   EXT FZ/    EXT MX/    EXT MY/    EXT MZ/
+          INT FX    INT FY    INT FZ     INT MX     INT MY     INT MZ
+
+                                                                      SUPPORT=1
+     8      0.00     -7.84      0.00       0.00       0.00       0.00
+         -152.56   -725.18     10.19      34.00      -1.91     581.72  111111
+
+    11      0.00     -7.84      0.00       0.00       0.00       0.00
+          152.56   -713.43     11.67      38.90       2.04    -586.26  111111
+
+    19      0.00     -7.84      0.00       0.00       0.00       0.00
+         -152.56   -725.18    -10.19     -34.00       1.91     581.72  111111
+
+    20      0.00     -7.84      0.00       0.00       0.00       0.00
+          152.56   -713.43    -11.67     -38.90      -2.04    -586.26  111111
+
+
+
+   ************ END OF DATA FROM INTERNAL STORAGE ************
+
+
+    49. FINISH
+     STAAD SPACE                                              -- PAGE NO.    5
+        
+
+
+             *********** END OF THE STAAD.Pro RUN ***********         
+
+               **** DATE= NOV 14,2024   TIME=  1:42:40 ****
+
+         ************************************************************
+         *   For technical assistance on STAAD.Pro, please visit    *
+         *   http://www.bentley.com/en/support/                     *
+         *                                                          *
+         *   Details about additional assistance from               *
+         *   Bentley and Partners can be found at program menu      *
+         *   Help->Technical Support                                *
+         *                                                          *
+         *           Copyright (c) Bentley Systems, Inc.            *
+         *                http://www.bentley.com                    *
+         ************************************************************
+                                                                     

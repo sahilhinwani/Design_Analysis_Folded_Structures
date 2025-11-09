@@ -1,0 +1,192 @@
+                                                                 PAGE NO.    1
+
+
+
+             ****************************************************        
+             *                                                  *        
+             *           STAAD.Pro 2024/Academic                *        
+             *           Version  24.00.00.577                  *        
+             *           Proprietary Program of                 *        
+             *           Bentley Systems, Inc.                  *        
+             *           Date=    NOV 13, 2024                  *        
+             *           Time=    11:11:52                      *        
+             *                                                  *        
+             *  Licensed to:                                    *        
+             ****************************************************        
+
+
+
+     1. STAAD SPACE
+INPUT FILE: C:\Users\HP\Desktop\Mini Project\Structure_2[1].STD
+     2. START JOB INFORMATION
+     3. ENGINEER DATE 01-OCT-24
+     4. END JOB INFORMATION
+     5. INPUT WIDTH 79
+     6. UNIT METER KN
+     7. JOINT COORDINATES
+     8. 1 0 0 0; 2 20 0 0; 3 0 0 20; 4 20 0 20; 5 0 -10 0; 6 20 -10 0; 7 0 -10 20
+     9. 8 20 -10 20
+    10. MEMBER INCIDENCES
+    11. 1 1 2; 2 4 2; 3 4 3; 4 3 1; 5 1 5; 6 3 7; 7 6 2; 8 8 4
+    12. ELEMENT INCIDENCES SHELL
+    13. 9 1 2 4 3
+    14. ELEMENT PROPERTY
+    15. 9 THICKNESS 0.2
+    16. DEFINE MATERIAL START
+    17. ISOTROPIC CONCRETE
+    18. E 2.17184E+07
+    19. POISSON 0.17
+    20. DENSITY 23.6158
+    21. ALPHA 5E-06
+    22. DAMP 0.05
+    23. TYPE CONCRETE
+    24. STRENGTH FCU 27578.9
+    25. ISOTROPIC STEEL
+    26. E 1.99947E+08
+    27. POISSON 0.3
+    28. DENSITY 76.8191
+    29. ALPHA 6E-06
+    30. DAMP 0.03
+    31. TYPE STEEL
+    32. STRENGTH FY 248210 FU 399894 RY 1.5 RT 1.2
+    33. END DEFINE MATERIAL
+    34. MEMBER PROPERTY
+    35. 5 TO 8 PRIS YD 0.6 ZD 0.6
+    36. 1 TO 4 TAPERED 0.2 0.06 0.2 0.2 0.03 0.2 0.03
+    37. CONSTANTS
+    38. MATERIAL CONCRETE MEMB 5 TO 8
+     STAAD SPACE                                              -- PAGE NO.    2
+        
+    39. MATERIAL STEEL MEMB 1 TO 4 9
+    40. SUPPORTS
+    41. 5 TO 8 FIXED
+    42. LOAD 1 LOADTYPE DEAD  TITLE LOAD CASE 1
+    43. SELFWEIGHT Y -1 LIST ALL
+    44. PERFORM ANALYSIS PRINT ALL
+
+
+
+            P R O B L E M   S T A T I S T I C S
+            -----------------------------------
+
+     NUMBER OF JOINTS          8  NUMBER OF MEMBERS       8
+     NUMBER OF PLATES          1  NUMBER OF SOLIDS        0
+     NUMBER OF SURFACES        0  NUMBER OF SUPPORTS      4
+
+           Using 64-bit analysis engine.
+ 
+           SOLVER USED IS THE IN-CORE ADVANCED MATH SOLVER
+ 
+   TOTAL      PRIMARY LOAD CASES =     1, TOTAL DEGREES OF FREEDOM =      24
+   TOTAL LOAD COMBINATION  CASES =     0  SO FAR.
+
+     STAAD SPACE                                              -- PAGE NO.    3
+        
+
+
+   LOADING     1  LOADTYPE DEAD  TITLE LOAD CASE 1                            
+   -----------
+
+       SELFWEIGHT  Y   -1.000
+
+      ACTUAL WEIGHT OF THE STRUCTURE =    6610.965 KN  
+
+
+FOR LOADING -     1
+APPLIED JOINT EQUIVALENT LOADS
+ JOINT   FORCE-X     FORCE-Y     FORCE-Z      MOM-X       MOM-Y       MOM-Z
+     1 0.00000E+00-1.61023E+03 0.00000E+00 5.22370E+01 0.00000E+00-5.22370E+01
+     2 0.00000E+00-1.61023E+03 0.00000E+00 5.22370E+01 0.00000E+00 5.22370E+01
+     3 0.00000E+00-1.61023E+03 0.00000E+00-5.22370E+01 0.00000E+00-5.22370E+01
+     4 0.00000E+00-1.61023E+03 0.00000E+00-5.22370E+01 0.00000E+00 5.22370E+01
+     5 0.00000E+00-4.25084E+01 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+     6 0.00000E+00-4.25084E+01 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+     7 0.00000E+00-4.25084E+01 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+     8 0.00000E+00-4.25084E+01 0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00
+
+          STATIC LOAD/REACTION/EQUILIBRIUM SUMMARY FOR CASE NO.     1
+          LOADTYPE DEAD  TITLE LOAD CASE 1                            
+
+
+           CENTER OF FORCE BASED ON Y FORCES ONLY (METE).
+         (FORCES IN NON-GLOBAL DIRECTIONS WILL INVALIDATE RESULTS)
+
+                        X =  0.100000003E+02
+                        Y = -0.257199654E+00
+                        Z =  0.100000003E+02
+TOTAL APPLIED LOAD     1
+
+   ***TOTAL APPLIED LOAD ( KN   METE ) SUMMARY (LOADING     1 )
+       SUMMATION FORCE-X =           0.00
+       SUMMATION FORCE-Y =       -6610.96
+       SUMMATION FORCE-Z =           0.00
+
+      SUMMATION OF MOMENTS AROUND THE ORIGIN-
+      MX=       66109.65  MY=           0.00  MZ=      -66109.65
+
+TOTAL REACTION LOAD    1
+
+   ***TOTAL REACTION LOAD( KN   METE ) SUMMARY (LOADING     1 )
+       SUMMATION FORCE-X =           0.00
+       SUMMATION FORCE-Y =        6610.96
+       SUMMATION FORCE-Z =           0.00
+
+      SUMMATION OF MOMENTS AROUND THE ORIGIN-
+      MX=      -66109.65  MY=          -0.00  MZ=       66109.65
+
+     STAAD SPACE                                              -- PAGE NO.    4
+        
+
+   MAXIMUM DISPLACEMENTS (  CM  /RADIANS) (LOADING      1)
+             MAXIMUMS    AT NODE
+      X =  4.43007E-06       1
+      Y = -2.05948E-01       4
+      Z =  4.43007E-06       1
+      RX= -1.82915E-04       4
+      RY= -8.47033E-22       1
+      RZ=  1.82915E-04       4
+
+
+
+   EXTERNAL AND INTERNAL JOINT LOAD SUMMARY ( KN   METE )-
+
+   JT     EXT FX/   EXT FY/   EXT FZ/    EXT MX/    EXT MY/    EXT MZ/
+          INT FX    INT FY    INT FZ     INT MX     INT MY     INT MZ
+
+                                                                      SUPPORT=1
+     5      0.00    -42.51      0.00       0.00       0.00       0.00
+           -2.55  -1610.23     -2.55      -8.45      -0.00       8.45  111111
+
+     6      0.00    -42.51      0.00       0.00       0.00       0.00
+            2.55  -1610.23     -2.55      -8.45      -0.00      -8.45  111111
+
+     7      0.00    -42.51      0.00       0.00       0.00       0.00
+           -2.55  -1610.23      2.55       8.45      -0.00       8.45  111111
+
+     8      0.00    -42.51      0.00       0.00       0.00       0.00
+            2.55  -1610.23      2.55       8.45      -0.00      -8.45  111111
+
+
+
+   ************ END OF DATA FROM INTERNAL STORAGE ************
+
+
+    45. FINISH
+
+
+             *********** END OF THE STAAD.Pro RUN ***********         
+
+               **** DATE= NOV 13,2024   TIME= 11:11:53 ****
+
+         ************************************************************
+         *   For technical assistance on STAAD.Pro, please visit    *
+         *   http://www.bentley.com/en/support/                     *
+         *                                                          *
+         *   Details about additional assistance from               *
+         *   Bentley and Partners can be found at program menu      *
+         *   Help->Technical Support                                *
+         *                                                          *
+         *           Copyright (c) Bentley Systems, Inc.            *
+         *                http://www.bentley.com                    *
+         ************************************************************
+                                                                     
